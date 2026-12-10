@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://iobitguides.github.io/sitemap.xml
